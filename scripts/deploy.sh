@@ -1,5 +1,5 @@
 #!/bin/bash
-REGION="eu-wt-1" 
+REGION="eu-west-1" 
 if  [ "$REGION" = "eu-west-1" ]
 then
     echo "True"
@@ -12,7 +12,7 @@ fi
 
 
 NAME=$(whoami)
-echo "Runing as $NAME"
+echo "Running as $NAME"
 
 
 
